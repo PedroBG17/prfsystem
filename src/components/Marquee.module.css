@@ -1,0 +1,28 @@
+.marqueeContainer {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    display: flex;
+}
+
+.marqueeContent {
+    display: flex;
+    white-space: nowrap;
+    animation: scroll linear infinite;
+    min-width: 100%;
+}
+
+.clone {
+    display: flex;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
